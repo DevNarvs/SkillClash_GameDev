@@ -1,0 +1,94 @@
+Create a high-resolution 2D game spritesheet PNG for a top-down 2D brawler game
+(pure bird's-eye view — camera looks straight down, no perspective tilt or isometric angle).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CHARACTER: [CHARACTER NAME]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[2-4 sentence character description. Include: body type, outfit, signature visual
+element (glow, particles, aura), color scheme, art influence. Focus on silhouette
+readability at small sizes.]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VIEW PERSPECTIVE (CRITICAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PURE TOP-DOWN (bird's-eye). Camera looks straight down.
+- "DOWN" = head at top, feet at bottom (facing viewer)
+- "UP" = back visible, head at bottom (facing away)
+- "LEFT"/"RIGHT" = character faces that side
+- Sprite pivot: CENTER of frame
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ART STYLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Pixel art, clean outlines, soft cel shading
+- 6-8 color palette + shading variants
+- Top-left light source, transparent PNG background
+- Must read well at 24x24 to 48x48 pixels
+- No background, no UI, no text
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LAYOUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- One animation per row (frames left → right)
+- 4 cardinal directions: DOWN, UP, LEFT, RIGHT (one row each)
+- Uniform frame size, pixel-grid aligned, no cropping
+- Single PNG, 4096x4096
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ANIMATIONS (top to bottom)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IDLE (4 dirs × 4 frames) — Rows 1-4
+  [Describe: stance, subtle motion, signature visual element idle behavior]
+
+WALK (4 dirs × 6 frames) — Rows 5-8
+  [Describe: gait style, secondary motion (cape, hair, tail), trail effects]
+
+SKILL 1 — [ABILITY NAME] (4 dirs × 6 frames) — Rows 9-12
+  [Describe per-frame: wind-up → attack → follow-through]
+  Mechanic: [range type, damage, area shape]
+
+SKILL 2 — [ABILITY NAME] (4 dirs × 6 frames) — Rows 13-16
+  [Describe per-frame: cast → release → recovery]
+  Mechanic: [range type, special effect]
+
+ULTIMATE — [ABILITY NAME] (4 dirs × 10 frames) — Rows 17-20
+  [Describe per-frame: charge-up → peak → release → landing]
+  Mechanic: [AoE radius, requires 4 charges]
+
+DODGE (4 dirs × 4 frames) — Rows 21-24
+  [Describe: compression → blur/afterimage → streak → recovery]
+  Mechanic: [tile distance, has invincibility frames]
+
+BLINK (4 dirs × 4 frames) — Rows 25-28
+  [Describe: dissolve → scatter → converge → solidify]
+  Mechanic: [teleport distance or special behavior]
+
+PARRY (4 dirs × 4 frames) — Rows 29-32
+  [Describe: defensive stance → guard active → impact flash → release]
+
+CHARGE (4 dirs × 8 frames) — Rows 33-36
+  [Describe: progressive energy build-up for ultimate]
+
+STUNNED (1 row × 4 frames) — Row 37
+  [Describe: stagger, dazed loop]
+
+DEATH (1 row × 6 frames) — Row 38
+  [Describe: hit reaction → collapse → still, energy fades]
+
+HIT (1 row × 2 frames) — Row 39
+  [Describe: brief flinch/recoil]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TECHNICAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Uniform frame size (64x64 or 128x128 per cell)
+- Pixel grid aligned, transparent PNG
+- Consistent character scale across all frames
+- Total: 39 rows, max 10 columns
+- Single 4096x4096 spritesheet
